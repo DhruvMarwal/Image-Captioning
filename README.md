@@ -130,8 +130,6 @@ POST /api/attention → 200
 
 ## Application
 
-> Add your screenshots in `/screenshots` folder
-
 ### 🔹 Overview
 
 > <img width="1900" height="866" alt="image" src="https://github.com/user-attachments/assets/3ba4a2ea-8edc-46af-83ac-ddc76cfe9cfa" />
